@@ -1,0 +1,4 @@
+# Caminhos relativos a este arquivo
+../parametros/param_01_referencia.py
+../parametros/param_02_conservadora.py
+../parametros/param_03_exploratoria.py
